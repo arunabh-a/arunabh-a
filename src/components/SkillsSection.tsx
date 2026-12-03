@@ -54,7 +54,15 @@ const SkillsSection = () => {
                         key={skill.name}
                         className={`text-xs font-mono px-3 py-1.5 rounded-md border cursor-pointer select-none ${getSkillStyle(skill.type)}`}
                     >
-                        <img src={skill.icon} alt={skill.name} className="inline-block w-4 h-4 mr-2" />
+                        <img
+                            src={skill.icon}
+                            alt={skill.name}
+                            width={16}
+                            height={16}
+                            loading="lazy"
+                            decoding="async"
+                            className="inline-block w-4 h-4 mr-2"
+                        />
                         {skill.name}
                     </span>
                 ))}

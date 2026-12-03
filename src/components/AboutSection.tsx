@@ -1,5 +1,6 @@
 import { PROFILE } from "@/lib/constants";
 import Image from "next/image";
+import avatarImg from "../../public/me-pic.webp";
 
 const AboutSection = () => {
     return (
@@ -24,14 +25,15 @@ const AboutSection = () => {
                     ))}
                 </div>
             </div>
-            <div className="shrink-0">
+            <div className="relative shrink-0 w-28 md:w-36 lg:w-48 aspect-square rounded-full overflow-hidden border-2 border-border bg-muted/40">
                 <Image
-                    src={PROFILE.avatarUrl}
+                    src={avatarImg}
                     alt={`${PROFILE.name} — Full Stack Developer & Software Engineer`}
-                    width={240}
-                    height={240}
+                    fill
                     priority
-                    className="w-28  md:w-36 lg:w-48 aspect-square rounded-full object-fill border-2 border-border"
+                    placeholder="blur"
+                    sizes="(max-width: 768px) 112px, (max-width: 1024px) 144px, 192px"
+                    className="object-cover"
                 />
             </div>
         </section>

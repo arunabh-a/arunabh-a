@@ -19,6 +19,7 @@ const projects: Project[] = PROJECTS_CONTENT.allProjects;
 const ProjectsSection = () => {
     const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
     const [isVisible, setIsVisible] = useState(false);
+    const [hasInteracted, setHasInteracted] = useState(false);
     const containerRef = useRef<HTMLDivElement>(null);
     const previewRef = useRef<HTMLDivElement>(null);
     const targetPositionRef = useRef({ x: 0, y: 0 });
@@ -60,6 +61,7 @@ const ProjectsSection = () => {
     };
 
     const handleMouseEnter = (index: number) => {
+        setHasInteracted(true);
         setHoveredIndex(index);
         setIsVisible(true);
     };
@@ -90,14 +92,17 @@ const ProjectsSection = () => {
             >
                 {/*TODO: lg:w-sm */}
                 <div className="relative aspect-video overflow-hidden rounded-lg bg-secondary/20 backdrop-blur-xl">
-                    {projects.map((project, index) => (
-                        <img
-                            key={project.title}
-                            src={project.image}
-                            alt={project.title}
-                            className={`absolute object-contain inset-0 rounded-xl zoom-out-10 h-full w-full  transition-all duration-500 ease-out ${hoveredIndex === index ? " opacity-100 blur-0" : " opacity-0 blur-sm"}`}
-                        />
-                    ))}
+                    {hasInteracted &&
+                        projects.map((project, index) => (
+                            <img
+                                key={project.title}
+                                src={project.image}
+                                alt={project.title}
+                                loading="lazy"
+                                decoding="async"
+                                className={`absolute object-contain inset-0 rounded-xl zoom-out-10 h-full w-full  transition-all duration-500 ease-out ${hoveredIndex === index ? " opacity-100 blur-0" : " opacity-0 blur-sm"}`}
+                            />
+                        ))}
                     <div className="absolute inset-0 bg-linear-to-t from-background/20 to-transparent" />
                 </div>
             </div>

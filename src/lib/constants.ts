@@ -22,7 +22,7 @@ export const PROFILE = {
         "Tabenspace & Productivity Tools",
         "Cloud & Distributed Systems",
     ],
-    avatarUrl: "/me-updated.png",
+    avatarUrl: "/me-pic.webp",
     email: "arunabh.nd@gmail.com",
 } as const;
 
@@ -187,7 +187,7 @@ export const EXPERIENCES: Experience[] = [
         company: "Hooc AI - Hoocup (Early Stage Startup)",
         role: "Full Stack Developer (Founding Team)",
         period: "Aug 2025 - April 2026",
-        logoUrl: "https://www.hooc.tech/favicon.ico",
+        logoUrl: "https://media.licdn.com/dms/image/v2/D560BAQFx5qY5VRdslw/company-logo_200_200/B56ZthtXcMG4AI-/0/1766870843457/hoocai_logo?e=2147483647&v=beta&t=0c4jVPblYHT2da_rTyc0zT_MBOElwadIqEAZGbVuIvk",
         description: [
             "Architected full stack features with Node.js and modern frameworks for real-time notifications, background jobs, and distributed backend services.",
             "Automated CI/CD deployments, monitoring, and cloud infrastructure across GCP and Oracle Cloud.",
@@ -224,7 +224,7 @@ export const PROJECTS_CONTENT = {
             image: "/tabenspace.png",
         },
         {
-            title: "Kanbrew",
+            title: "Yohaku",
             description:
                 "Kanban board task manager and tracking system built with Next.js, React, Node.js, Express, and PostgreSQL.",
             tags: [
@@ -235,7 +235,7 @@ export const PROJECTS_CONTENT = {
                 "Express",
                 "Neon",
             ],
-            href: "https://github.com/arunabh-a/Kanbrew",
+            href: "https://yohaku.crohent.com/",
             image: "/Arunabh-Logo.png",
         },
         {
@@ -254,14 +254,14 @@ export const PROJECTS_CONTENT = {
             href: "https://github.com/arunabh-a/Shirclex",
             image: "/experience/shirclex.png",
         },
-        {
-            title: "ParTable",
-            description:
-                "High-performance dynamic table creator and data management application built with React and JavaScript.",
-            tags: ["React", "JavaScript"],
-            href: "https://github.com/arunabh-a/ParTable",
-            image: "/Arunabh-Logo.png",
-        },
+        // {
+        //     title: "PrecVault",
+        //     description:
+        //         "A Modern Minimal Passwords and Secrets Manager. Available for Desktop and Mobile",
+        //     tags: ["React", "TypeScript", "Rust", "Tauri", "Flutter"],
+        //     href: "https://github.com/arunabh-a/ParTable",
+        //     image: "/Arunabh-Logo.png",
+        // },
     ],
 };
 

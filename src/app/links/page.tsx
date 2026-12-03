@@ -6,6 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import React from "react";
 import type { Metadata } from "next";
+import tabenspaceOgImg from "../../../public/tabenspace-og.png";
 
 export const metadata: Metadata = {
     title: "Links — Arunabh Bhattacharya",
@@ -26,7 +27,7 @@ const Page = () => {
     const content = SOCIAL_LINKS;
     return (
         <div className="flex items-start justify-center min-h-screen">
-            <div className="flex max-w-3xl flex-col gap-8">
+            <div className="flex w-full max-w-3xl flex-col gap-8">
                 <div className=" flex-col gap-4">
                     <h1 className="text-3xl font-mono font-semibold">Links &bull; Arunabh Bhattacharya</h1>
                     <p className="text-sm font-bold text-muted-foreground">
@@ -39,7 +40,7 @@ const Page = () => {
                         <LatestProjectLink
                             title={PROJECTS_CONTENT.latestProject.title}
                             href={PROJECTS_CONTENT.latestProject.href}
-                            image={PROJECTS_CONTENT.latestProject.image}
+                            image={tabenspaceOgImg}
                         />
 
                         <LinkPageItem
